@@ -1,0 +1,20 @@
+/**
+* 
+* style.css
+* @author - Lameen
+* @date - 21/04/2023
+**/
+
+header {
+    background-color: #39afbd;
+    padding: 15px 0;
+    display: flex;
+    justify-content: flex-start;
+}
+.header-title {
+    color: #fff;
+}
+.arrow-left-icon {
+    font-size: 12px;
+    margin: 0 18px 0 30px;
+}

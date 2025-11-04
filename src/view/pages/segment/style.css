@@ -1,0 +1,271 @@
+/**
+* 
+* style.css
+* @author - Lameen
+* @date - 21/04/2023
+**/
+
+/* Background overlay */
+.popup-box {
+    background: #00000050;
+    width: 100%; 
+    height: 100vh; 
+    position: fixed;
+    top: 0;
+    right: 0;
+    text-align: left;
+}
+
+/* Main popup container */
+.box {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 380px;
+    background-color: #fff;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column; /* stack content above footer */
+    overflow: hidden;       /* scroll handled by content */
+    box-sizing: border-box;
+}
+
+/* Header label for description */
+.label-name {
+    color: #2d2d2d;
+    font-size: 15px;
+    font-weight: 400;
+    margin: 10px 0 10px 0;
+}
+
+/* Scrollable content area */
+.popup-content {
+    padding: 20px;
+    flex: 1;               /* take remaining height */
+    overflow-y: auto;      /* scroll when content exceeds */
+}
+
+/* Traits display container */
+.traits-container {
+    display: flex;
+    justify-content: flex-end;
+    margin: 15px 0 15px 0;
+}
+
+.dot-container {
+    margin: 5px 3px 0 0;
+}
+
+.traits-label {
+    color: #2d2d2d;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.mr-15 {
+    margin-right: 15px;
+}
+
+/* Add schema link */
+.add-schema-link {
+    color: #39afbd;
+    font-size: 13px;
+    margin: 15px 0 10px 0;
+    display: inline-block;
+}
+
+.add-schema-link.disabled {
+    color: #ccc;
+    pointer-events: none;
+    cursor: default;
+}
+
+/* Row layout for dropdowns and labels */
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.cell-1 {
+    flex: 1;
+}
+
+.cell-w20 {
+    width: 20px;
+}
+
+.cell-w24 {
+    width: 24px;
+}
+
+.dot-box {
+    margin: 17px 0 0 0;
+}
+
+/* Trash icon style */
+.trash-icon {
+    color: #dfe4ea;
+    margin: 11px 0px 0 9px;
+    display: inline-block;
+}
+
+.trash-icon:hover {
+    color: #cc4539;
+    cursor: pointer;
+}
+
+/* Footer design (kept same) */
+.popup-footer {
+    padding: 20px 0 0 20px;
+    width: 360px;
+    border-top: 1px solid #dddddf;
+    background-color: #fff; /* keeps design same */
+    flex-shrink: 0;        /* prevent shrinking */
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+}
+
+.row-fixed {
+    display: inline-flex;
+}
+
+.mb-10 {
+    margin-bottom: 10px;
+}
+
+.error-text {
+    color: #f02a19;
+    font-size: 12px;
+}
+/* Container for dynamically added dropdowns */
+.newDropdownBox {
+    height: auto;
+}
+
+/* Optional: Scrollbar styling for better UX */
+.popup-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.popup-content::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 3px;
+}
+
+.popup-content::-webkit-scrollbar-track {
+    background-color: #f0f0f0;
+}
+
+
+/*/* *
+* 
+* style.css
+* @author - Lameen
+* @date - 21/04/2023
+**/
+
+/*.popup-box {
+    background: #00000050;
+    width: 100%; 
+    height: 100vh; 
+    position: fixed;
+    top: 0;
+    right: 0;
+    text-align: left;
+}
+.box {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    box-sizing: border-box;
+    width: 380px;
+    background-color: #fff;
+    border-radius: 4px;
+    overflow: auto;
+}
+.label-name {
+    color: #2d2d2d;
+    font-size: 15px;
+    font-weight: 400;
+    margin: 10px 0 10px 0;
+}
+.popup-content {
+    padding: 20px;
+    position: relative;
+}
+.traits-container {
+    display: flex;
+    justify-content: flex-end;
+    margin: 15px 0 15px 0;
+}
+.dot-container {
+    margin: 5px 3px 0 0;
+}
+.traits-label {
+    color: #2d2d2d;
+    font-size: 13px;
+    font-weight: 400;
+}
+.mr-15 {
+    margin-right: 15px;
+}
+.add-schema-link {
+    color: #39afbd;
+    font-size: 13px;
+    margin: 15px 0 10px 0;
+    display: inline-block;
+}
+.row {
+    display: flex;
+    flex-direction: row;
+}
+.cell-1 {
+    flex: 1;
+}
+.cell-w20 {
+    width: 20px;
+}
+.cell-w24 {
+    width: 24px;
+}
+.dot-box {
+    margin: 17px 0 0 0;
+}
+.trash-icon {
+    color: #dfe4ea;
+    margin: 11px 0px 0 9px;
+    display: inline-block;
+}
+.trash-icon:hover {
+    color: #cc4539;
+    cursor: pointer;
+}
+.popup-footer {
+    position: absolute;
+    bottom: 20px;
+    left: 0px;
+    padding: 20px 0 0 20px;
+    width: 360px;
+    border-top: 1px solid #dddddf;
+}
+.row-fixed {
+    display: inline-flex;
+}
+/* .line {
+    border: 1px solid #dddddf;
+    width: 378px;
+    position: absolute;
+    bottom: 75px;
+    left: 0px;
+} */
+/*.mb-10 {
+    margin-bottom: 10px;
+}
+
+.newDropdownBox {
+    height: auto;
+}*/

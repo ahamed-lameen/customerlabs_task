@@ -1,0 +1,16 @@
+/**
+* 
+* style.css
+* @author - Lameen
+* @date - 21/04/2023
+**/
+
+.drop-down {
+    border-radius: 7px;
+    color: #2d2d2d;
+    border: 1px solid #dddddf;
+    padding: 11px 0px 11px 9px;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+} 

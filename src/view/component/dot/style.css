@@ -1,0 +1,12 @@
+/**
+* 
+* style.css
+* @author - Lameen
+* @date - 06/04/2023
+**/
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}

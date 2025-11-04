@@ -1,0 +1,16 @@
+/**
+* 
+* style.css
+* @author - Lameen
+* @date - 21/04/2023
+**/
+
+.layout-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    /* box-sizing: border-box; */
+    /* margin: 20% auto 0 auto; */
+}
